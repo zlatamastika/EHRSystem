@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<DialogPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.medical.controller.AddDoctorController"
+            prefWidth="400" prefHeight="350">
+
+    <headerText>Добавление нового врача</headerText>
+
+    <content>
+        <VBox spacing="10">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+
+            <Label text="Фамилия:"/>
+            <TextField fx:id="lastNameField" promptText="Введите фамилию"/>
+
+            <Label text="Имя:"/>
+            <TextField fx:id="firstNameField" promptText="Введите имя"/>
+
+            <Label text="Отчество:"/>
+            <TextField fx:id="middleNameField" promptText="Введите отчество"/>
+
+            <Label text="Специализация:"/>
+            <TextField fx:id="specializationField" promptText="Например: Терапевт"/>
+
+            <Label text="Кабинет:"/>
+            <TextField fx:id="cabinetField" promptText="Номер кабинета"/>
+
+            <Label text="График работы:"/>
+            <TextField fx:id="scheduleField" promptText="Например: Пн-Пт 8:00-16:00"/>
+        </VBox>
+    </content>
+</DialogPane>

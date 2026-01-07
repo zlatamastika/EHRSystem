@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane xmlns:fx="http://javafx.com/fxml/1"
+          hgap="10" vgap="10"
+          fx:controller="com.ehrsystem.ehrsystem2.AddDoctorController">
+
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+
+    <Label text="Фамилия*:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="lastNameField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+    <Label text="Имя*:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <TextField fx:id="firstNameField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+    <Label text="Email:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <TextField fx:id="emailField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+    <Label text="Специализация*:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+    <ComboBox fx:id="specializationComboBox" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+    <Label text="Отделение*:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+    <ComboBox fx:id="departmentComboBox" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+    <Label text="Опыт работы (лет):" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+    <Spinner fx:id="experienceSpinner" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+    <HBox spacing="10" GridPane.rowIndex="6" GridPane.columnIndex="0" GridPane.columnSpan="2">
+        <padding><Insets top="20"/></padding>
+        <Button text="Сохранить" onAction="#handleOk" defaultButton="true"/>
+        <Button text="Отмена" onAction="#handleCancel"/>
+    </HBox>
+
+</GridPane>

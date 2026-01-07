@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<DialogPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.medical.controller.AddMedicalRecordController"
+            prefWidth="500" prefHeight="400">
+
+    <headerText>Добавление медицинской записи</headerText>
+
+    <content>
+        <VBox spacing="10">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+
+
+            <Label text="Пациент:"/>
+            <TextField fx:id="patientField" promptText="ФИО пациента"/>
+
+            <Label text="Дата рождения:"/>
+            <DatePicker fx:id="birthDatePicker"/>
+
+            <Label text="Врач:"/>
+            <ComboBox fx:id="doctorComboBox" promptText="Выберите врача"/>
+
+            <Label text="Дата приема:"/>
+            <DatePicker fx:id="visitDatePicker"/>
+
+            <Label text="Диагноз:"/>
+            <TextField fx:id="diagnosisField" promptText="Диагноз"/>
+
+            <Label text="Лечение:"/>
+            <TextArea fx:id="treatmentField" promptText="Назначенное лечение"
+                      prefRowCount="3"/>
+
+            <Label text="Примечания:"/>
+            <TextArea fx:id="notesField" promptText="Дополнительные заметки"
+                      prefRowCount="2"/>
+        </VBox>
+    </content>
+</DialogPane>
